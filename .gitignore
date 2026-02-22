@@ -1,0 +1,26 @@
+# Data Files 
+DataCreation/merged_processed_output.csv
+DataCreation/csv_files
+src/lhi_results.csv
+src/row_wise_legal_entities_summ.json
+src/row_wise_legal_entities.json
+DataFiles/output_rr.json
+DataFiles/rhetorical_roles_data.json
+src/lhi_results_advanced.csv
+src/lhi_results_trial_20.csv_files
+Rhetorical Role Lableling/generated_data/complete_predictions.csv
+*/__pycache__
+
+# environment variables
+DataCreation/.env
+*/venv
+*/.env
+
+# NER model checkpoint
+Models/model.pt
+
+# Ignore by extension (GLOBAL)
+*.csv
+*.log
+*.json
+*.jsonl
